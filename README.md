@@ -41,7 +41,7 @@ The engine is organized into six sequential layers plus an ML extension:
 - `pykalman` — Kalman filter implementation
 
 **ML Layer**
-- `TensorFlow / Keras` — BiLSTM regime model
+- `PyTorch` — BiLSTM regime model
 - `scikit-learn` — preprocessing and evaluation
 
 **Infrastructure**
@@ -75,4 +75,4 @@ If the model assigns >30% probability to a breakdown regime, the trade signal is
 
 ## Required Reading
 
-- *Advances in Financial Machine Learning* — Marcos Lopez de Prado
+- [*Advances in Financial Machine Learning* — Marcos Lopez de Prado](https://a.co/d/0ijEvwRr)
